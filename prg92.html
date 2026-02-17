@@ -1,0 +1,220 @@
+DOCTYPE html>
+<html>
+<head>
+    <title>Forms Using Table</title>
+</head>
+<body>
+
+<center>
+<h1>HTML learner</h1>
+</center>
+
+<hr>
+<h2> Login Form</h2>
+<form>
+<table border="1" cellpadding="8">
+    <tr>
+        <td>Username</td>
+        <td><input type="text" placeholder="Enter username" required></td>
+    </tr>
+    <tr>
+        <td>Password</td>
+        <td><input type="password" placeholder="Enter password" required></td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <input type="submit" value="Login">
+        </td>
+    </tr>
+</table>
+</form>
+
+<hr>
+<h2> Registration Form</h2>
+<form>
+<table border="1" cellpadding="8">
+    <tr>
+        <td>Name</td>
+        <td><input type="text"></td>
+    </tr>
+    <tr>
+        <td>Email</td>
+        <td><input type="email"></td>
+    </tr>
+    <tr>
+        <td>Phone</td>
+        <td><input type="tel"></td>
+    </tr>
+    <tr>
+        <td>Password</td>
+        <td><input type="password"></td>
+    </tr>
+    <tr>
+        <td>Confirm Password</td>
+        <td><input type="password"></td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <input type="submit" value="Register">
+        </td>
+    </tr>
+</table>
+</form>
+
+<hr>
+<h2> Gender and  Hobbies</h2>
+<form>
+<table border="1" cellpadding="8">
+    <tr>
+        <td>Gender</td>
+        <td>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </td>
+    </tr>
+    <tr>
+        <td>Hobbies</td>
+        <td>
+            <input type="checkbox"> Reading
+            <input type="checkbox"> Music
+            <input type="checkbox"> Sports
+            <input type="checkbox"> Coding
+        </td>
+    </tr>
+</table>
+</form>
+
+<hr>
+<h2>Date and Time</h2>
+<form>
+<table border="1" cellpadding="8">
+    <tr>
+        <td>Date of Birth</td>
+        <td><input type="date"></td>
+    </tr>
+    <tr>
+        <td>Time</td>
+        <td><input type="time"></td>
+    </tr>
+</table>
+</form>
+
+<hr>
+<h2> Country Selection</h2>
+<form>
+<table border="1" cellpadding="8">
+    <tr>
+        <td>Country</td>
+        <td>
+            <select>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+                <option>Canada</option>
+                <option>Australia</option>
+            </select>
+        </td>
+    </tr>
+</table>
+</form>
+
+<hr>
+<h2> Feedback Form</h2>
+<form>
+<table border="1" cellpadding="8">
+    <tr>
+        <td>Name</td>
+        <td><input type="text"></td>
+    </tr>
+    <tr>
+        <td>Email</td>
+        <td><input type="email"></td>
+    </tr>
+    <tr>
+        <td>Rating</td>
+        <td>
+            <input type="radio" name="rate">1
+            <input type="radio" name="rate">2
+            <input type="radio" name="rate">3
+            <input type="radio" name="rate">4
+            <input type="radio" name="rate">5
+        </td>
+    </tr>
+    <tr>
+        <td>Comments</td>
+        <td><textarea rows="4" cols="25"></textarea></td>
+    </tr>
+</table>
+</form>
+<hr>
+<h2> Required, Placeholder and Default</h2>
+<form>
+<table border="1" cellpadding="8">
+    <tr>
+        <td>Name</td>
+        <td><input type="text" placeholder="Enter name" required></td>
+    </tr>
+    <tr>
+        <td>Email</td>
+        <td><input type="email" placeholder="example@gmail.com" required></td>
+    </tr>
+    <tr>
+        <td>Country</td>
+        <td><input type="text" value="India"></td>
+    </tr>
+</table>
+</form>
+
+<hr>
+
+
+<h2> Student Application Form</h2>
+<form>
+<table border="1" cellpadding="8">
+    <tr>
+        <td>Name</td>
+        <td><input type="text"></td>
+    </tr>
+    <tr>
+        <td>Email</td>
+        <td><input type="email"></td>
+    </tr>
+    <tr>
+        <td>Course</td>
+        <td>
+            <select>
+                <option>BTech</option>
+                <option>BSc CS</option>
+                <option>B.ED/option>
+                <option>MBA</option>
+            </select>
+        </td>
+    </tr>
+    <tr>
+        <td>Gender</td>
+        <td>
+            <input type="radio" name="g"> Male
+            <input type="radio" name="g"> Female
+        </td>
+    </tr>
+    <tr>
+        <td>Skills</td>
+        <td>
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> Java
+            <input type="checkbox"> Python
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" align="center">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </td>
+    </tr>
+</table>
+</form>
+
+</body>
+</html>
